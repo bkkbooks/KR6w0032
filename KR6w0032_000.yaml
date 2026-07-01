@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6w0032/d/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 表無表章詳體文集
+  edition:
+    short: d
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D32/D32n8891.xml
+    old_id: D32n8891
+hash: sha256:3608e7983da891ac7e4c52febe611e27d702c3097a33f562b809fa9cb4a77891

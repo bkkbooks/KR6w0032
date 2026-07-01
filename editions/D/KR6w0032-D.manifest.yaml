@@ -1,0 +1,162 @@
+canonical_identifier: bkk:krp/KR6w0032/D/v1
+canonical_location: https://kanripo.org/bkk/KR6w0032/D/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 表無表章詳體文集
+  identifiers:
+    krp: KR6w0032
+    cbeta: D32n8891
+    cbeta_old_id: D32n8891
+    authorityid: CA0008031
+    json_key: D8891
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/D/D32/D32n8891.xml
+    old_id: D32n8891
+  edition:
+    short: D
+assets:
+  parts:
+  - {seq: 0, filename: KR6w0032_000-D.yaml, hash: 'sha256:3608e7983da891ac7e4c52febe611e27d702c3097a33f562b809fa9cb4a77891'}
+  - {seq: 1, filename: KR6w0032_001-D.yaml, hash: 'sha256:2a47680deb9dbf8ff9aba08e15f946c2156dcaf51d38e71c8f25f4ea43ca98e1'}
+  - {seq: 2, filename: KR6w0032_002-D.yaml, hash: 'sha256:759c9826ffd9729cfc6db4ff57b63f23f2ab865fd8fe433a7b960cece0e63d7e'}
+  - {seq: 3, filename: KR6w0032_003-D.yaml, hash: 'sha256:37ddf0a56157353e23402bdc212a1c2f29c049ff870afbdfe43e618375ce0d15'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6w0032_000-D.markers.yaml, hash: 'sha256:14492660dd434edbdb201a6e8748e797fefcb66b5072247dbfc583d2bbfe658e'}
+  - {seq: 1, role: markers, filename: assets/KR6w0032_001-D.markers.yaml, hash: 'sha256:ba59305a347fc1617769ceeb50b36caa33aae6a14788e5726995bc479db3fcc9'}
+  - {seq: 2, role: markers, filename: assets/KR6w0032_002-D.markers.yaml, hash: 'sha256:4dc477205c85a983f6853b9a22b09c0c28f32e99b8e3de9481a8007191fa768b'}
+  - {seq: 3, role: markers, filename: assets/KR6w0032_003-D.markers.yaml, hash: 'sha256:42ef2fe55a3c4f714e20a0b04859d37586a10b22d23f0f80f5ad66d1d5d04bbb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6w0032_D_001-juan-start
+    span:
+    - body
+    - 0
+    - 22191
+  label: 表無表章詳體文集卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0032_D_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 辨名門第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0032_D_001-mulu-2
+    span:
+    - body
+    - 10048
+    - 10048
+  label: 出體門第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0032_D_001-mulu-3
+    span:
+    - body
+    - 14867
+    - 14867
+  label: 假實分別門第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6w0032_D_001-mulu-4
+    span:
+    - body
+    - 15805
+    - 15805
+  label: 具支多少門第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0032_D_002-juan-start
+    span:
+    - body
+    - 0
+    - 23722
+  label: 表無表章詳體文集卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6w0032_D_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 得捨分齊第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0032_D_003-juan-start
+    span:
+    - body
+    - 0
+    - 23093
+  label: 表無表章詳體文集卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0032_D_003-mulu-1
+    span:
+    - body
+    - 13461
+    - 13461
+  label: 界地有無門第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0032_D_003-mulu-2
+    span:
+    - body
+    - 16093
+    - 16093
+  label: 四大造性門第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0032_D_003-mulu-3
+    span:
+    - body
+    - 17217
+    - 17217
+  label: 應成差別門第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0032_D_003-mulu-4
+    span:
+    - body
+    - 19972
+    - 19972
+  label: 先後得捨門第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6w0032_D_003-mulu-5
+    span:
+    - body
+    - 21523
+    - 21523
+  label: 問󷨽分別門第十
+  type: mulu
+  level: 1
+hash: sha256:e94d1bfa9b9cf7aee1857aa92a0a09c180d9c207c58f2691ca78fa136e31480f
